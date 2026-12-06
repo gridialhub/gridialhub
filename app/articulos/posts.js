@@ -1,6 +1,20 @@
 // app/articulos/posts.js
 export const posts = [
   {
+    slug: "posts/como-reducir-input-lag-pc-2026",
+    title: "Cómo reducir el input lag en PC en 2026: guía completa de NVIDIA Reflex, AMD Anti-Lag y G-SYNC",
+    date: "2026-12-06",
+    readingTime: "8 min de lectura",
+    meta: "6 de diciembre de 2026 · 8 min de lectura",
+    excerpt: "Reduce el input lag en PC con NVIDIA Reflex, AMD Anti-Lag o Intel XeLL. Configura G-SYNC, FreeSync y Windows 11, y comprueba si mejora la respuesta.",
+    href: "/articulos/posts/como-reducir-input-lag-pc-2026",
+    image: "/articulos/input-lag-pc-2026.webp",
+    thumbnail: "/articulos/thumbs/input-lag-pc-2026",
+    category: "Hardware",
+    thumbClass: "thumb-pc",
+    tags: ["Input lag", "NVIDIA Reflex", "AMD Anti-Lag", "Intel XeLL", "VRR"],
+  },
+  {
     "slug": "posts/stuttering-buenos-fps-pc",
     "title": "¿Por qué los juegos dan tirones aunque tengas buenos FPS? Guía para identificar el stuttering en PC",
     "date": "2026-10-10",
